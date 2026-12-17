@@ -1,0 +1,19 @@
+{
+  "project": "MPC16Pads",
+  "platform": "ios",
+  "github": {
+    "owner": "DjAlexMpc",
+    "repo": "AlexMpc"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {},
+  "flutter": {
+    "version": "3.50.3",
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
